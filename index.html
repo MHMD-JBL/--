@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة المحاضرات الطبية</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --primary-color: #2c3e50;
+            --accent-color: #1abc9c;
+            --card-bg: #ffffff;
+            --text-color: #34495e;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #34495e);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            padding: 25px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid var(--accent-color);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-subtitle {
+            font-weight: bold;
+            color: #7f8c8d;
+            margin: 15px 0 8px;
+            font-size: 0.95rem;
+        }
+
+        .links-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .btn-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #f8f9fa;
+            color: var(--text-color);
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            border: 1px solid #e9ecef;
+            transition: all 0.2s ease;
+        }
+
+        .btn-link:hover {
+            background-color: var(--accent-color);
+            color: white;
+            border-color: var(--accent-color);
+        }
+
+        .btn-playlist {
+            background-color: #e74c3c;
+            color: white;
+            font-weight: bold;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .btn-playlist:hover {
+            background-color: #c0392b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 5px;
+            background-color: var(--primary-color);
+            color: white;
+            font-size: 1.1rem;
+        }
+
+        /* ألوان مخصصة لكل مادة للتمييز البصري */
+        .anatomy { border-top-color: #2ecc71; }
+        .physiology { border-top-color: #3498db; }
+        .histology { border-top-color: #9b59b6; }
+        .behavior { border-top-color: #f1c40f; }
+        .biochem { border-top-color: #e67e22; }
+        .publichealth { border-top-color: #1abc9c; }
+        .embryo { border-top-color: #e74c3c; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📚 بوابة المحاضرات الطبية</h1>
+        <p>منصة منظمة لتسهيل الوصول إلى جميع محاضراتكم الأكاديمية</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+
+            <!-- Anatomy Card -->
+            <div class="card anatomy">
+                <h2>💀 الأناتومي (Anatomy)</h2>
+                
+                <div class="section-subtitle">محاضرات د. إلياس:</div>
+                <div class="links-list">
+                    <a href="https://www.youtube.com/watch?v=MGZwtLhyxRs" target="_blank" class="btn-link">Neck 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/qFNr2GYLF90?si=KuKgM2LeTwo3cFGK" target="_blank" class="btn-link">Neck 2 <span>🔗</span></a>
+                    <a href="https://youtu.be/e15JDlJ6n5c?si=QA_65ciq33LXA1z_" target="_blank" class="btn-link">Neck 3 <span>🔗</span></a>
+                    <a href="https://youtu.be/upDHkaP93NU?si=w_gO9_EXz9OkFhZc" target="_blank" class="btn-link">الانجواينل كانال <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">أناتومي أبو ديس (Neck):</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/iBlgBwwSBSE?si=qrVr8mH3LbdFAqdW" target="_blank" class="btn-link">محاضرة 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/jL89bASbhGM?si=4cZCSISqPbROYz5O" target="_blank" class="btn-link">محاضرة 2 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">أناتومي لاب - د. أسماء عابد:</div>
+                <div class="links-list">
+                    <a href="https://www.youtube.com/watch?v=qcbGPpPsObQ" target="_blank" class="btn-link">Lc1 <span>🔗</span></a>
+                    <a href="https://www.youtube.com/watch?v=sv7mxroE-xE" target="_blank" class="btn-link">Lc2 <span>🔗</span></a>
+                    <a href="https://youtu.be/07MUofIlI8w?feature=shared" target="_blank" class="btn-link">Lc3 <span>🔗</span></a>
+                    <a href="https://youtu.be/SUIHBKgVAgA?si=Ql8AFP2i-Ri_pnYy" target="_blank" class="btn-link">Lc3a <span>🔗</span></a>
+                    <a href="https://youtu.be/WLTPonMehi0?si=d_PM38wakyNYcCUN" target="_blank" class="btn-link">Lc3b <span>🔗</span></a>
+                    <a href="https://www.youtube.com/watch?v=T77vcsgnjcY" target="_blank" class="btn-link">Lc4 <span>🔗</span></a>
+                    <a href="https://youtu.be/fsbSU8swqrc?si=42AZj4qktgYWP88P" target="_blank" class="btn-link">Lc5 <span>🔗</span></a>
+                    <a href="https://www.youtube.com/watch?v=yekBfyVr2Pc" target="_blank" class="btn-link">Neck lc6 <span>🔗</span></a>
+                </div>
+            </div>
+
+            <!-- Physiology Card -->
+            <div class="card physiology">
+                <h2>🫁 الفسيولوجي (Physiology)</h2>
+                
+                <div class="section-subtitle">د. صالح - SKM:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/V7hP2VWsmfU" target="_blank" class="btn-link">Lc13 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/iJYQfxwyIB0" target="_blank" class="btn-link">Lc13 p2 <span>🔗</span></a>
+                    <a href="https://youtu.be/Vz3myo64qew" target="_blank" class="btn-link">Lc14 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/ISbiNCIgD0c" target="_blank" class="btn-link">Lc14 p2 <span>🔗</span></a>
+                    <a href="https://youtu.be/IunuN-S0ei8" target="_blank" class="btn-link">Lc15 <span>🔗</span></a>
+                    <a href="https://youtu.be/C5yULZE-fbY" target="_blank" class="btn-link">Lc16 <span>🔗</span></a>
+                    <a href="https://youtu.be/LrmcTe5skrQ" target="_blank" class="btn-link">Lc17 <span>🔗</span></a>
+                    <a href="https://youtu.be/nSonA6V_G8s" target="_blank" class="btn-link">Lc18 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/CKRg3LYGVoM" target="_blank" class="btn-link">Lc18 p2 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">د. صالح - CVS:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/B1fVDn56kRU" target="_blank" class="btn-link">Lc19 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/zYQXJaeet_E" target="_blank" class="btn-link">Lc19 p2 <span>🔗</span></a>
+                    <a href="https://youtu.be/1RJBQsN6CbQ" target="_blank" class="btn-link">Lc20 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/tAJVEexvyxo" target="_blank" class="btn-link">Lc20 p2 <span>🔗</span></a>
+                    <a href="https://youtu.be/3lsn288OgvI" target="_blank" class="btn-link">Lc21 p1 <span>🔗</span></a>
+                    <a href="https://youtu.be/E2MJxnQyISA" target="_blank" class="btn-link">Lc21 p2 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">د. صالح - Urinary System:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/n1lfRXVhZpo" target="_blank" class="btn-link">Lc22 <span>🔗</span></a>
+                    <a href="https://youtu.be/UUJmCIwzYtY" target="_blank" class="btn-link">Lc23 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">مصادر إضافية:</div>
+                <a href="https://youtube.com/playlist?list=PLFGSR6g26lt8JNW9Bay2XNAyQ7oCqaAq3&si=SLFrWPo0up-Kq7iP" target="_blank" class="btn-link btn-playlist">بلاي ليست د. محمد الشريف 📺</a>
+            </div>
+
+            <!-- Histology Card -->
+            <div class="card histology">
+                <h2>🔬 الهستولوجي (Histology)</h2>
+                <p style="font-size:0.9rem; color:#7f8c8d; margin-top:-5px;">مع د. هاني الأنقر</p>
+                <div class="links-list">
+                    <span class="section-subtitle">Connective Tissue (CT):</span>
+                    <a href="https://youtu.be/zQea8rSHyJM" target="_blank" class="btn-link">المحاضرة 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/XFxtFHcqZZs" target="_blank" class="btn-link">المحاضرة 2 <span>🔗</span></a>
+                    <a href="https://youtu.be/opy8g0a9byA?si=dnjag6xPMoYUvoaK" target="_blank" class="btn-link">المحاضرة 3 <span>🔗</span></a>
+                    
+                    <span class="section-subtitle">باقي الشباتر:</span>
+                    <a href="https://youtu.be/_d4LKy_JccU?si=fJF93hS_JsYid2DU" target="_blank" class="btn-link">Blood 🩸</a>
+                    <a href="https://youtu.be/WpYMta4b40k?si=1xsCs3XC9 packet" target="_blank" class="btn-link">Cartilages 🦴</a>
+                    <a href="https://youtu.be/WAeLMbT4lBk?si=pg9_SP4Lv456XlfB" target="_blank" class="btn-link">Bone 🦴</a>
+                    <a href="https://youtu.be/T0c0ejC16_0?si=JU5A4PaWhrFdArmQ" target="_blank" class="btn-link">Nervous System (NS) 🧠</a>
+                </div>
+            </div>
+
+            <!-- Behavioral Sciences Card -->
+            <div class="card behavior">
+                <h2>🧠 علم السلوكيات (Psychology)</h2>
+                
+                <div class="section-subtitle">المحاضرات الحالية د. مهند حمدان:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/V7qQyouLywk?si=D9WLNSp80FgO0s1e" target="_blank" class="btn-link">Psychiatric Disorders 1 - P1 <span>🔗</span></a>
+                    <a href="https://youtu.be/oRfysGLT54Q?si=PRnRral2hsJzkJko" target="_blank" class="btn-link">Psychiatric Disorders 1 - P2 <span>🔗</span></a>
+                    <a href="https://youtu.be/1uKZmjhA3CQ?si=AiOXE0jn1ZjDkzuB" target="_blank" class="btn-link">Psychiatric Disorders 2 - P1 <span>🔗</span></a>
+                    <a href="https://youtu.be/Q2GNLDGhX4o?si=3m1JITjprQbZK6Xz" target="_blank" class="btn-link">Psychiatric Disorders 2 - P2 <span>🔗</span></a>
+                    <a href="https://youtu.be/jairAyhI1VA?si=SkHB020xmuu0wI9U" target="_blank" class="btn-link">Sleep disorders 💤</a>
+                    <a href="https://youtu.be/LBzRWvmIizY?si=RPkiUpZNnnFxrrAf" target="_blank" class="btn-link">Substance use disorders 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/deij3gdxM2o?si=V5EJmeAR1vPrJt00" target="_blank" class="btn-link">Substance use disorders 2 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">مصادر إضافية:</div>
+                <a href="https://youtube.com/playlist?list=PLFGSR6g26lt_64lfJjiqj7UhyzZ9WGwIL&si=-V5NOAuhfteoUQdD" target="_blank" class="btn-link btn-playlist">بلاي ليست د. محمد الغليظ 📺</a>
+            </div>
+
+            <!-- Biochemistry Card -->
+            <div class="card biochem">
+                <h2>🧪 البيوكيم (Biochemistry)</h2>
+                <p style="font-size:0.9rem; color:#7f8c8d; margin-top:-5px;">مع د. محمد عليان</p>
+                
+                <div class="section-subtitle">Lipid:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/Y-MUWL1Mzds?si=cZfhbIj10yazS7NV" target="_blank" class="btn-link">Lipid 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/Y-MUWL1Mzds?si=cZfhbIj10yazS7NV" target="_blank" class="btn-link">Lipid 2 <span>🔗</span></a>
+                    <a href="https://youtu.be/oQGOXEkudsQ" target="_blank" class="btn-link">Lipid 3 <span>🔗</span></a>
+                    <a href="https://youtu.be/Q5n1V0jCMdo?si=BMRgKs2Q0rRNlo4y" target="_blank" class="btn-link">Lipid 4 <span>🔗</span></a>
+                    <a href="https://youtu.be/TKIxN-eUNVw" target="_blank" class="btn-link">Lipid 5 <span>🔗</span></a>
+                    <a href="https://youtu.be/P4WsfpRW0BE" target="_blank" class="btn-link">Lipid 6 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">Amino acid and protein:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/Hhxuy7HzvcM?si=Vg7bzAYtAnlgX1Ke" target="_blank" class="btn-link">محاضرة 1 <span>🔗</span></a>
+                    <a href="https://youtu.be/IzwkH7hiBjI?si=UnYmqfcJPeKdLFGp" target="_blank" class="btn-link">محاضرة 2 <span>🔗</span></a>
+                </div>
+            </div>
+
+            <!-- Public Health Card -->
+            <div class="card publichealth">
+                <h2>🏥 الصحة العامة (Public Health)</h2>
+                <p style="font-size:0.9rem; color:#7f8c8d; margin-top:-5px;">مع د. عايدة حلس</p>
+                <div class="links-list">
+                    <a href="https://youtu.be/jvDBxB86PoI?si=s35HC0kDcWKfnWN0" target="_blank" class="btn-link">9a <span>🔗</span></a>
+                    <a href="https://youtu.be/REX2OZy5_24?si=NNhD17ePdWph7Cet" target="_blank" class="btn-link">9b <span>🔗</span></a>
+                    <a href="https://youtu.be/qnn1nLrOhDY?si=OYLwzQwkqAg-adR7" target="_blank" class="btn-link">10a <span>🔗</span></a>
+                    <a href="https://youtu.be/r3bHDxXExZU?si=-prCVgh30VpHgbaw" target="_blank" class="btn-link">10b <span>🔗</span></a>
+                    <a href="https://youtu.be/y5q6A69g4cQ?si=X8ynH4tVROze0ljh" target="_blank" class="btn-link">11a <span>🔗</span></a>
+                    <a href="https://youtu.be/l8P7ZXgWvj4?si=-MIBD5T7H-18LsmT" target="_blank" class="btn-link">11b <span>🔗</span></a>
+                    <a href="https://youtu.be/F03qDW9bmRg?si=51IB0mbnuheunAnL" target="_blank" class="btn-link">12a <span>🔗</span></a>
+                    <a href="https://youtu.be/k-LjSHEcWtE?si=66H49z0-UH_a3vew" target="_blank" class="btn-link">12b <span>🔗</span></a>
+                    <a href="https://youtu.be/IHYOnZOsSEY?si=Wih6H5zu_zADw4B8" target="_blank" class="btn-link">محاضرة 13 <span>🔗</span></a>
+                </div>
+            </div>
+
+            <!-- Embryology Card -->
+            <div class="card embryo">
+                <h2>👶 علم الأجنة (Embryology)</h2>
+                
+                <div class="section-subtitle">مع د. سوسن:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/vw5GAKhnLZg" target="_blank" class="btn-link">محاضرة 5 <span>🔗</span></a>
+                    <a href="https://youtu.be/Ciqu21y2H6Q?si=_D9VwCKr4VLKU-rQ" target="_blank" class="btn-link">محاضرة 6 <span>🔗</span></a>
+                    <a href="https://youtu.be/S4n-2co1Yk0?si=QHsG02A_BdlZ5p3W" target="_blank" class="btn-link">محاضرة 7 <span>🔗</span></a>
+                    <a href="https://youtu.be/FaVPWLrA5Iw" target="_blank" class="btn-link">محاضرة 8 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">مع د. عصمت:</div>
+                <div class="links-list">
+                    <a href="https://youtu.be/5qW4AM--UGU?si=3si5FO8EhiWedE_P" target="_blank" class="btn-link">محاضرة 9 <span>🔗</span></a>
+                    <a href="https://youtu.be/JkyN4r9XtBw?si=KGP8pPmtR38BgdqF" target="_blank" class="btn-link">محاضرة 10 <span>🔗</span></a>
+                    <a href="https://youtu.be/LG3VB890Mcg?si=Y2Mro_PejiMNtNcu" target="_blank" class="btn-link">محاضرة 11 <span>🔗</span></a>
+                </div>
+
+                <div class="section-subtitle">مصادر وقوائم خارجية متميزة:</div>
+                <div class="links-list">
+                    <a href="https://youtube.com/playlist?list=PLFGSR6g26lt-G20cuj_6UXbe1h9KMTbBu&si=zg_-Wt1atpM6yIvf" target="_blank" class="btn-link btn-playlist">بلاي ليست د. محمد الغليظ 📺</a>
+                    <a href="https://youtube.com/playlist?list=PLs0O24oUQeaBklIyuwQf1HwsnWqnlUYdk&si=Md6ebSi_9c92pkc4" target="_blank" class="btn-link btn-playlist">محاضرات أحمد فريد 📺</a>
+                    <a href="https://youtube.com/playlist?list=PLIZNmuBMEjaNu9HQzRqZjQVfuxOy2SHp8&feature=shared" target="_blank" class="btn-link btn-playlist">محاضرات وهدان 📺</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>بالتوفيق والنجاح للجميع.. ولا تنسونا من صالح دعائكم 🤍</p>
+    </footer>
+
+</body>
+</html>
